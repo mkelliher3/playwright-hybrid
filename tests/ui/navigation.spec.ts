@@ -5,9 +5,7 @@ import fetch from "cross-fetch";
 test.beforeEach(async ({ page }) => {
     const blocker = await PlaywrightBlocker.fromPrebuiltAdsAndTracking(fetch);
     await blocker.enableBlockingInPage(page);
-
     await page.goto('/');
-    // await page.getByRole('button', { name: 'Consent' }).click();
 });
 
 test('main navigation links are available', async ({ page }) => {
