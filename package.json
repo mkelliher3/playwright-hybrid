@@ -11,5 +11,9 @@
   "devDependencies": {
     "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-playwright": "^2.20.3",
+    "cross-fetch": "^4.1.0"
   }
 }
