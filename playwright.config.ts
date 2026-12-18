@@ -1,5 +1,5 @@
-import { defineConfig, devices } from '@playwright/test';
 import 'dotenv/config';
+import { defineConfig, devices } from '@playwright/test';
 
 /**
  * Read environment variables from file.
@@ -26,7 +26,7 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    baseURL: 'https://automationexercise.com/',
+    baseURL: process.env.BASE_URL,
     trace: 'on-first-retry',
   },
 

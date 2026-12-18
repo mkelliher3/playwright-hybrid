@@ -27,4 +27,9 @@ export class LoginPage {
 
     //NB, the form locator is a key detail. The login page has two email inputs on that page, both with the same placeholder. 
     //Scoping to .login-form prevents a strict-mode violation and keeps the page object honest.
+
+    async goToSignup() {
+        await this.page.getByRole('link', { name: 'Signup / Login' }).click();
+        return this;
+    }
 }
