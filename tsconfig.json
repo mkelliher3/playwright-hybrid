@@ -8,5 +8,5 @@
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["tests/**/*.ts", "playwright.config.ts", "config/**/*.ts"]
+  "include": ["tests/**/*.ts", "playwright.config.ts", "config/**/*.ts", "fixtures/**/*.ts"]
 }
