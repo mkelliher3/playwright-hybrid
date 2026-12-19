@@ -39,19 +39,19 @@ export default defineConfig({
     },
     {
       name: 'chromium',
-      testDir: './tests/ui',
+      testMatch: ['tests/ui/**/*.spec.ts', 'tests/hybrid/**/*.spec.ts'],
       use: { ...devices['Desktop Chrome'], baseURL: process.env.BASE_URL },
     },
 
     {
       name: 'firefox',
-      testDir: './tests/ui',
+      testMatch: ['tests/ui/**/*.spec.ts', 'tests/hybrid/**/*.spec.ts'],
       use: { ...devices['Desktop Firefox'], baseURL: process.env.BASE_URL },
     },
 
     {
       name: 'webkit',
-      testDir: './tests/ui',
+      testMatch: ['tests/ui/**/*.spec.ts', 'tests/hybrid/**/*.spec.ts'],
       use: { ...devices['Desktop Safari'], baseURL: process.env.BASE_URL },
     },
 
