@@ -33,18 +33,26 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     {
+      name: 'api',
+      testDir: './tests/api',
+      use: { baseURL: process.env.BASE_URL }
+    },
+    {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      testDir: './tests/ui',
+      use: { ...devices['Desktop Chrome'], baseURL: process.env.BASE_URL },
     },
 
     {
       name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
+      testDir: './tests/ui',
+      use: { ...devices['Desktop Firefox'], baseURL: process.env.BASE_URL },
     },
 
     {
       name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
+      testDir: './tests/ui',
+      use: { ...devices['Desktop Safari'], baseURL: process.env.BASE_URL },
     },
 
     /* Test against mobile viewports. */
