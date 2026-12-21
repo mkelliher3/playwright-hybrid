@@ -30,7 +30,7 @@ export class AccountApi {
                 state: 'New York',
                 city: 'New York',
                 mobile_number: '5551234567'
-            },
+            }
         });
         return this.parse(response);
     };
