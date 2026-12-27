@@ -8,6 +8,7 @@
     "test:api": "playwright test --project=api",
     "test:ui": "playwright test --project=chromium",
     "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit",
+    "test:mobile": "playwright test --project=mobile-chrome --project=mobile-safari",
     "test:hybrid": "playwright test --grep @hybrid",
     "test:debug": "playwright test --debug",
     "report": "playwright show-report"

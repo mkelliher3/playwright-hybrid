@@ -6,6 +6,7 @@ const uiMatch = ['tests/ui/**/*.spec.ts', 'tests/hybrid/**/*.spec.ts']
 export default defineConfig({
   fullyParallel: true,
   retries: process.env.CI ? 1 : 0,
+  workers: process.env.CI ? 2 : undefined,
   reporter: [['html', { open: 'never' }], ['list']],
   use: {
     baseURL: process.env.BASE_URL,
@@ -42,6 +43,12 @@ export default defineConfig({
       name: 'mobile-chrome',
       testMatch: uiMatch,
       use: { ...devices['Pixel 10'] }
+    },
+
+    {
+      name: 'mobile-safari',
+      testMatch: uiMatch,
+      use: { ...devices['iPhone 15'] }
     },
 
     /* Test against mobile viewports. */
