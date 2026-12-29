@@ -18,6 +18,7 @@ type WorkerFixtures = {
 
 export const test = base.extend<TestFixtures, WorkerFixtures>({
     blocker: [
+        // eslint-disable-next-line no-empty-pattern
         async ({ }, use) => {
             const blocker = await PlaywrightBlocker.fromPrebuiltAdsAndTracking(fetch);
             await use(blocker);
